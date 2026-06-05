@@ -1,0 +1,2 @@
+Maya tool for anyone who regularly pushes batches of animations from Maya into Unreal. You point it at a folder of .ma/.mb files (animation done on the same rig), and the script transfers the keys to your rig one by one, lines them up back-to-back on the timeline, then fills the Game Exporter itself: clip names, start, end. After that you just hit Export. Wrote it for myself after getting tired of typing 30 clips by hand before every build.
+<img width="1436" height="312" alt="image" src="https://github.com/user-attachments/assets/37813370-e696-4cd0-9646-4676e255e6b4" />
